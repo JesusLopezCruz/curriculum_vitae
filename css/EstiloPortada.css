@@ -1,0 +1,55 @@
+/***********************************************
+
+Estilos: Página personal: Portada
+
+
+Fecha: 25 / Octubre / 2025
+
+****************************************************/
+
+html, body {
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+  }
+
+  #cube-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    transform-style: preserve-3d;
+    transition: transform 2.5s ease-in-out;
+    cursor: pointer;
+  }
+
+  .face {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    backface-visibility: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #face-front {
+      background:url(../assest/img/fondo_escritorio.webp);
+  }
+
+  #face-back {
+    background: transparent;
+    transform: rotateY(180deg);
+    overflow: hidden;
+  }
+
+  #face-back iframe {
+    width: 100vw;
+    height: 100vh;
+    border: none;
+       
+  }
+
+  /* Gira el cubo */
+  #cube-container.rotate {
+    transform: rotateY(180deg);
+  }

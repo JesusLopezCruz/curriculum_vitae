@@ -1,0 +1,116 @@
+/***********************************************
+
+Estilos: Página personal: Principal
+
+
+Fecha: 03 / Diciembre / 2025
+
+****************************************************/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/****************** header ********************/
+/**************************************     barra superior fija de menu y acceso  ****/
+header{
+    position: fixed;
+    top: 0rem;
+    left: .25rem;
+    z-index: 1050;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    z-index: 200;
+}
+
+header .caja_acceso{
+    margin-right: .5rem;
+}
+#usuario{
+    border: 0;
+    border-bottom: 1px solid red;
+}
+.boton_ok{
+    border:0;
+    background-color: white;
+}
+.caja_acceso .caja_acceso_usuario{
+    padding: 10px;
+}
+
+/**************************************     barra superior fija de menu y acceso  ****/
+/* Posición arriba a la izquierda */
+    .dropdown {
+      position: relative;
+      margin: 10px; /* separación del borde superior e izquierdo */
+        }
+
+    .dropdown > button {
+      padding: 10px;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+       .menu {
+      position: absolute;
+      top: calc(100% + 8px);
+      left: 0; /* se despliega hacia abajo alineado al botón */
+      min-width: 180px;
+      background: white;
+      box-shadow: 0 8px 25px rgba(20,30,60,0.12);
+      overflow: hidden;
+      opacity: 0;
+      pointer-events: none;
+      transform: scale(0.95);
+      transition: opacity .18s ease, transform .18s ease;
+      z-index: 20;
+      text-align: center;
+    }
+
+    .menu a {
+      display: block;
+      padding: 10px;
+      text-decoration: none;
+      color: #0f172a;
+      font-size: 15px;
+      transform: translateY(4px);
+      transition: transform .18s ease, background .12s ease;
+    }
+
+    .menu a:hover,
+    .menu a:focus {
+      background: #c8c8ca;
+    }
+
+    .dropdown:hover .menu,
+    .dropdown:focus-within .menu {
+      opacity: 1;
+      pointer-events: auto;
+      transform: scale(1);
+    }
+
+/********  estilos Generales y de recursos ******/
+.separadores{
+    margin-bottom: 10%;
+}
+.box {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1 1 300px;        /* mínimo 300px y luego se ajusta */
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 10px 10px gray;
+}
+
+/********  footer ******/
+footer .caja_footer{
+    display: flex;
+    justify-content: center;
+}

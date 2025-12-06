@@ -1,0 +1,30 @@
+/****************************************************************
+
+Estilo: html css y javascript
+
+*************************************************************/
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+        font-family: "Georgia", "Times New Roman", serif;
+}
+/********  estilos Generales y de recursos ******/
+.separadores{
+    margin-bottom: 10%;
+}
+.box {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1 1 300px;        /* mínimo 300px y luego se ajusta */
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 10px 10px gray;
+}
+
+
+

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="./css/EstiloPortada.css">
+<title>Pág.Personal: Portada</title>
+<link rel="icon" type="image/vnd.icon" href="assest/logo/logo_255x250.png">
+</head>
+<body>
+
+<div id="cube-container" title="Haz clic en cualquier parte para ir a presentación">
+  <div class="face" id="face-front">
+    <img src="assest/logo/logo_blanco.png" alt="Logo" />
+  </div>
+  <div class="face" id="face-back">
+    <!-- iframe que carga la página de destino para mostrar en la transición -->
+    <iframe src="principal.html" loading="eager"></iframe>
+  </div>
+</div>
+
+<script>
+  const cube = document.getElementById('cube-container');
+
+  // Listener en todo el body para detectar clics en cualquier parte
+  document.body.addEventListener('click', () => {
+    cube.classList.add('rotate');
+
+    // Al acabar la transición, redirige a la URL del iframe (la página cargada)
+    cube.addEventListener('transitionend', () => {
+      window.location.href = cube.querySelector('iframe').src;
+    }, { once: true });
+  }, { once: true }); // solo se ejecuta una vez
+</script>
+
+</body>
+</html>
+
